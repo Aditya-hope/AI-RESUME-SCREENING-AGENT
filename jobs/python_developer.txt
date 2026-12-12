@@ -1,0 +1,27 @@
+**Job Title:** Python Backend Developer
+
+**Required Skills:**
+- Python
+- Flask
+- REST APIs
+- SQL
+- Git and GitHub
+- Database management
+
+**Experience:** Minimum 2 years of backend development experience.
+
+**Education:** Bachelor's degree in Computer Science, IT, or a related field.
+
+**Responsibilities:**
+- Develop and maintain backend applications using Python and Flask.
+- Build and integrate REST APIs.
+- Work with relational databases.
+- Write clean, maintainable and reusable code.
+- Collaborate with frontend developers.
+- Debug and optimize applications.
+
+**Preferred Skills:**
+- Docker
+- AWS
+- Redis
+- Basic knowledge of machine learning
