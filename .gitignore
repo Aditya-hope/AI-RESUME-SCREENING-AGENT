@@ -10,7 +10,6 @@ wheels/
 .venv
 .env
 .venv/
-
 *.pyc
 data/
 output/
